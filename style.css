@@ -1,0 +1,19 @@
+body{
+  font-family: Arial;
+  background:#eef2f7;
+  padding:20px;
+}
+button{
+  padding:12px 18px;
+  background:#007bff;
+  border:none;
+  color:#fff;
+  border-radius:6px;
+  cursor:pointer;
+}
+video{
+  width:100%;
+  max-width:400px;
+  border:2px solid #000;
+  border-radius:10px;
+}
